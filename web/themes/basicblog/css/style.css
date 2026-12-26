@@ -120,7 +120,13 @@ blockquote {
   padding: 1rem;
 }
 
-
+div.boxout {
+  float: left;
+  width: 25%;
+  border: 1px #000;
+  background-color: silver;
+  margin: 10px;
+}
 
 /* Citation styling. */
 .footnote__citation,
