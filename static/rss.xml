@@ -7,16 +7,31 @@
     <language>en</language>
     
     <item>
-  <title>Advice for junior web developers</title>
+  <title>I'm so glad I made this a static site</title>
+  <link>https://www.andytawse.co.uk/blog/im-so-glad-i-made-static-site</link>
+  <description>
+&lt;span&gt;I'm so glad I made this a static site&lt;/span&gt;
+
+&lt;span&gt;&lt;span&gt;sysadmin&lt;/span&gt;&lt;/span&gt;
+
+&lt;span&gt;&lt;time datetime="2026-12-26T22:00:05+00:00" title="Saturday, December 26, 2026 - 22:00"&gt;26  December  2026&lt;/time&gt;
+&lt;/span&gt;
+</description>
+  <pubDate>Sat, 26 Dec 2026 22:00:05 +0000</pubDate>
+    <dc:creator>sysadmin</dc:creator>
+    <guid isPermaLink="false">14 at https://www.andytawse.co.uk</guid>
+    </item>
+<item>
+  <title>Non-coding advice for junior web developers</title>
   <link>https://www.andytawse.co.uk/blog/advice-junior-web-developers</link>
-  <description><![CDATA[
-<span>Advice for junior web developers</span>
+  <description>
+&lt;span&gt;Non-coding advice for junior web developers&lt;/span&gt;
 
-<span><span>sysadmin</span></span>
+&lt;span&gt;&lt;span&gt;sysadmin&lt;/span&gt;&lt;/span&gt;
 
-<span>10  January  2026
-</span>
-]]></description>
+&lt;span&gt;&lt;time datetime="2026-01-10T09:31:28+00:00" title="Saturday, January 10, 2026 - 09:31"&gt;10  January  2026&lt;/time&gt;
+&lt;/span&gt;
+</description>
   <pubDate>Sat, 10 Jan 2026 09:31:28 +0000</pubDate>
     <dc:creator>sysadmin</dc:creator>
     <guid isPermaLink="false">13 at https://www.andytawse.co.uk</guid>
@@ -24,14 +39,14 @@
 <item>
   <title>Adventures with LLMs and CMSes - Cursor IDE and frontend. Part 1</title>
   <link>https://www.andytawse.co.uk/blog/llm-cms-cursor-ide-frontend-claude</link>
-  <description><![CDATA[
-<span>Adventures with LLMs and CMSes - Cursor IDE and frontend. Part 1</span>
+  <description>
+&lt;span&gt;Adventures with LLMs and CMSes - Cursor IDE and frontend. Part 1&lt;/span&gt;
 
-<span><span>sysadmin</span></span>
+&lt;span&gt;&lt;span&gt;sysadmin&lt;/span&gt;&lt;/span&gt;
 
-<span>8  January  2025
-</span>
-]]></description>
+&lt;span&gt;&lt;time datetime="2025-01-08T19:48:09+00:00" title="Wednesday, January 8, 2025 - 19:48"&gt;8  January  2025&lt;/time&gt;
+&lt;/span&gt;
+</description>
   <pubDate>Wed, 08 Jan 2025 19:48:09 +0000</pubDate>
     <dc:creator>sysadmin</dc:creator>
     <guid isPermaLink="false">10 at https://www.andytawse.co.uk</guid>
@@ -39,14 +54,14 @@
 <item>
   <title>Running an older version of Bitwig on Ubuntu 24</title>
   <link>https://www.andytawse.co.uk/blog/running-older-version-bitwig-ubuntu-24</link>
-  <description><![CDATA[
-<span>Running an older version of Bitwig on Ubuntu 24</span>
+  <description>
+&lt;span&gt;Running an older version of Bitwig on Ubuntu 24&lt;/span&gt;
 
-<span><span>sysadmin</span></span>
+&lt;span&gt;&lt;span&gt;sysadmin&lt;/span&gt;&lt;/span&gt;
 
-<span>22  December  2024
-</span>
-]]></description>
+&lt;span&gt;&lt;time datetime="2024-12-22T18:57:58+00:00" title="Sunday, December 22, 2024 - 18:57"&gt;22  December  2024&lt;/time&gt;
+&lt;/span&gt;
+</description>
   <pubDate>Sun, 22 Dec 2024 18:57:58 +0000</pubDate>
     <dc:creator>sysadmin</dc:creator>
     <guid isPermaLink="false">11 at https://www.andytawse.co.uk</guid>
@@ -54,14 +69,14 @@
 <item>
   <title>Debugging Google Cloud Run functions when running in Functions Emulator</title>
   <link>https://www.andytawse.co.uk/blog/debugging-google-cloud-run-functions-when-running-functions-emulator</link>
-  <description><![CDATA[
-<span>Debugging Google Cloud Run functions when running in Functions Emulator</span>
+  <description>
+&lt;span&gt;Debugging Google Cloud Run functions when running in Functions Emulator&lt;/span&gt;
 
-<span><span>sysadmin</span></span>
+&lt;span&gt;&lt;span&gt;sysadmin&lt;/span&gt;&lt;/span&gt;
 
-<span>17  December  2024
-</span>
-]]></description>
+&lt;span&gt;&lt;time datetime="2024-12-17T17:27:35+00:00" title="Tuesday, December 17, 2024 - 17:27"&gt;17  December  2024&lt;/time&gt;
+&lt;/span&gt;
+</description>
   <pubDate>Tue, 17 Dec 2024 17:27:35 +0000</pubDate>
     <dc:creator>sysadmin</dc:creator>
     <guid isPermaLink="false">9 at https://www.andytawse.co.uk</guid>
@@ -69,14 +84,14 @@
 <item>
   <title>LibreOffice-exported PDF upload to LinkedIn not working</title>
   <link>https://www.andytawse.co.uk/blog/libreoffice-pdf-linkedin</link>
-  <description><![CDATA[
-<span>LibreOffice-exported PDF upload to LinkedIn not working</span>
+  <description>
+&lt;span&gt;LibreOffice-exported PDF upload to LinkedIn not working&lt;/span&gt;
 
-<span><span>sysadmin</span></span>
+&lt;span&gt;&lt;span&gt;sysadmin&lt;/span&gt;&lt;/span&gt;
 
-<span>9  December  2024
-</span>
-]]></description>
+&lt;span&gt;&lt;time datetime="2024-12-09T10:48:35+00:00" title="Monday, December 9, 2024 - 10:48"&gt;9  December  2024&lt;/time&gt;
+&lt;/span&gt;
+</description>
   <pubDate>Mon, 09 Dec 2024 10:48:35 +0000</pubDate>
     <dc:creator>sysadmin</dc:creator>
     <guid isPermaLink="false">5 at https://www.andytawse.co.uk</guid>
@@ -84,14 +99,14 @@
 <item>
   <title>How this site was built</title>
   <link>https://www.andytawse.co.uk/blog/how-site-was-built</link>
-  <description><![CDATA[
-<span>How this site was built</span>
+  <description>
+&lt;span&gt;How this site was built&lt;/span&gt;
 
-<span><span>sysadmin</span></span>
+&lt;span&gt;&lt;span&gt;sysadmin&lt;/span&gt;&lt;/span&gt;
 
-<span>6  December  2024
-</span>
-]]></description>
+&lt;span&gt;&lt;time datetime="2024-12-06T09:53:49+00:00" title="Friday, December 6, 2024 - 09:53"&gt;6  December  2024&lt;/time&gt;
+&lt;/span&gt;
+</description>
   <pubDate>Fri, 06 Dec 2024 09:53:49 +0000</pubDate>
     <dc:creator>sysadmin</dc:creator>
     <guid isPermaLink="false">4 at https://www.andytawse.co.uk</guid>
@@ -99,14 +114,14 @@
 <item>
   <title>Authentication when running Google Cloud Run functions locally with Functions Emulator</title>
   <link>https://www.andytawse.co.uk/blog/authentication-when-running-google-cloud-run-functions-locally-functions-emulator</link>
-  <description><![CDATA[
-<span>Authentication when running Google Cloud Run functions locally with Functions Emulator</span>
+  <description>
+&lt;span&gt;Authentication when running Google Cloud Run functions locally with Functions Emulator&lt;/span&gt;
 
-<span><span>sysadmin</span></span>
+&lt;span&gt;&lt;span&gt;sysadmin&lt;/span&gt;&lt;/span&gt;
 
-<span>27  November  2024
-</span>
-]]></description>
+&lt;span&gt;&lt;time datetime="2024-11-27T13:42:23+00:00" title="Wednesday, November 27, 2024 - 13:42"&gt;27  November  2024&lt;/time&gt;
+&lt;/span&gt;
+</description>
   <pubDate>Wed, 27 Nov 2024 13:42:23 +0000</pubDate>
     <dc:creator>sysadmin</dc:creator>
     <guid isPermaLink="false">1 at https://www.andytawse.co.uk</guid>
