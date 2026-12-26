@@ -41,6 +41,8 @@ filters:
       footnotes_dialog: false
       footnotes_dialog_prevent_bubbling: false
       footnotes_footer_disable: false
+      footnotes_preview_show_text: true
+      footnotes_preview_character: ''
   filter_html:
     id: filter_html
     provider: filter

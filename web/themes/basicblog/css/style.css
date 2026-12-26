@@ -121,11 +121,18 @@ blockquote {
 }
 
 div.boxout {
-  float: left;
+  float: right;
   width: 25%;
   border: 1px #000;
-  background-color: silver;
+  background-color: #F5F5F5;
+  border: 1px solid #e48e54;
+  font-size: 0.9rem;
   margin: 10px;
+  padding: 5px;
+}
+div.boxout-center {
+  float: none;
+  width: 100%;
 }
 
 /* Citation styling. */
