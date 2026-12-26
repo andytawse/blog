@@ -20,6 +20,10 @@ h1 {
     padding-left: 1rem;
 }
 
+main {
+  width: 65%;
+  margin: 0 auto;
+}
 article {
     font-family: serif;
     padding: 1rem;
@@ -133,6 +137,7 @@ div.boxout {
 div.boxout-center {
   float: none;
   width: 100%;
+  margin: 0;
 }
 
 /* Citation styling. */
