@@ -81,6 +81,11 @@ header ul li a:hover {
 header a:visited {
     color: #fff;
 }
+header p a {
+    color: #fff;
+    text-decoration: none;
+}
+
 
 footer {
     margin-bottom: 0.5rem;
@@ -134,11 +139,19 @@ div.boxout {
   margin: 10px;
   padding: 5px;
 }
+@media (max-width: 760px) {
+    div.boxout {
+        float: none;
+        width: 100%;
+        margin: 0;
+    }
+}
 div.boxout-center {
   float: none;
   width: 100%;
   margin: 0;
 }
+
 
 /* Citation styling. */
 .footnote__citation,
